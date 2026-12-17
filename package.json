@@ -1,0 +1,17 @@
+{
+  "name": "versalo",
+  "version": "1.0.0",
+  "description": "Versalo — a multilingual Shopify storefront demo",
+  "scripts": {
+    "dev": "astro",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "astro": "^7.5.2"
+  }
+}

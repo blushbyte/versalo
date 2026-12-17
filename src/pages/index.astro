@@ -1,0 +1,131 @@
+---
+import "../styles/site.css";
+import regular from "@fontsource-variable/source-serif-4/files/source-serif-4-latin-standard-normal.woff2?url";
+import italic from "@fontsource-variable/source-serif-4/files/source-serif-4-latin-standard-italic.woff2?url";
+import sans from "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url";
+const base = import.meta.env.BASE_URL;
+const url = new URL(base, Astro.site);
+const title = "Sell in 30 languages by Friday | Versalo for Shopify";
+const description = "Translate your Shopify store into 30 languages in one click with Versalo. Try a sample product page and get started for $19 a month.";
+const benefits = [
+  ["One click to translate", "Translate your Shopify store in one go. Skip the copy and paste on every product page."],
+  ["30 languages, one store", "Reach new markets without building a separate storefront for each language."],
+  ["A familiar shopping trip", "Help shoppers understand product details and find the right button in their own language."]
+];
+const languages = [
+  ["en", "English", "Hello!", "Riviera city bike", "A lightweight frame and a wicker basket for mornings at the market.", "Add to cart", "Added to cart"],
+  ["fr", "Français", "Bonjour !", "Vélo de ville Riviera", "Un cadre léger et un panier en osier pour vos matins au marché.", "Ajouter au panier", "Ajouté au panier"],
+  ["es", "Español", "¡Hola!", "Bicicleta urbana Riviera", "Un cuadro ligero y una cesta de mimbre para tus mañanas en el mercado.", "Añadir al carrito", "En el carrito"],
+  ["it", "Italiano", "Ciao!", "Bici da città Riviera", "Un telaio leggero e un cestino in vimini per le mattine al mercato.", "Aggiungi al carrello", "Nel carrello"],
+  ["de", "Deutsch", "Hallo!", "Riviera Stadtrad", "Ein leichter Rahmen und ein Weidenkorb für den morgendlichen Marktbesuch.", "In den Warenkorb", "Im Warenkorb"]
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={url} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Versalo" />
+  <meta property="og:url" content={url} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={new URL("social.jpg", url)} />
+  <meta property="og:image:alt" content="Versalo – Sell in 30 languages by Friday, illustrated with a seaside shopping street." />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href={base+"mark.svg"} type="image/svg+xml" />
+  {[regular, italic, sans].map(font => <link rel="preload" href={font} as="font" type="font/woff2" crossorigin="anonymous" />)}
+</head>
+<body id="top">
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+  </svg>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#top"><img src={base+"mark.svg"} width="40" height="40" alt="" />Versalo</a>
+      <div class="links" id="links">
+        <a href="#benefits">Benefits</a><a href="#demo">Live demo</a><a href="#pricing">Pricing</a>
+      </div>
+      <a href="#signup" class="cta small">Get started <svg aria-hidden="true"><use href="#arrow" /></svg></a>
+      <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="street" aria-labelledby="headline">
+      <picture>
+        <source media="(max-width: 760px)" srcset={base+"street880.webp"} />
+        <img src={base+"street1440.webp"} srcset={base+"street1440.webp 1440w, "+base+"street1774.webp 1774w"} sizes="100vw" width="1774" height="887" fetchpriority="high" alt="" />
+      </picture>
+      <div class="intro">
+        <h1 id="headline">Sell in 30 languages <em>by Friday<svg aria-hidden="true" viewBox="0 0 310 20" fill="currentColor"><path d="M1 17C62 0 209-3 285 6Q311 10 307 13Q152 5 7 19Z"/></svg></em></h1>
+        <p>Translate your Shopify store into 30 languages in one click. Make every shopper feel at home.</p>
+        <div class="actions">
+          <a class="cta" id="start" href="#signup">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="cta secondary" href="#demo"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8" fill="none"/><path fill="currentColor" d="M10 7.5v9l7-4.5Z"/></svg>See how it works</a>
+        </div>
+      </div>
+      {languages.slice(1).map(([code, name, greeting]) => (
+        <a class={"bubble "+code} href="#demo" data-demo={code} aria-label={"Try the demo in "+name}>
+          <span class={"flag "+code} aria-hidden="true"></span><span lang={code}>{greeting}</span>
+        </a>
+      ))}
+    </section>
+    <section class="wrap benefits" id="benefits" aria-label="Benefits">
+      {benefits.map(([heading, copy], i) => <article>
+        <div class="spot" aria-hidden="true"><img src={base+"spots900.webp"} width="900" height="300" style={"left:-"+i*100+"%"} alt=""/></div>
+        <h2>{heading}</h2><p>{copy}</p>
+      </article>)}
+    </section>
+    <section class="demo" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Take the store <em>for a spin</em></h2>
+      <p>Choose a language to translate this sample product page.</p>
+      <div class="languages" role="group" aria-label="Sample language">
+        {languages.map(([code, name]) => <button data-language={code} lang={code} aria-pressed={code==="en"?"true":"false"}>{name}</button>)}
+      </div>
+      <div class="sample">
+        <img src={base+"bike720.webp"} width="720" height="720" loading="lazy" alt="Teal city bike with flowers in a wicker basket" />
+        <div aria-live="polite" aria-atomic="true">
+          {languages.map(([code,,,name, copy, add, added]) =>
+            <article lang={code} hidden={code!=="en"}>
+              <h3>{name}</h3>
+              <p>{copy}</p>
+              <button class="cart" aria-pressed="false" data-add={add} data-added={added}>{add}</button>
+            </article>)}
+        </div>
+      </div>
+    </section>
+    <section id="pricing" aria-label="Pricing and signup">
+      <div class="plan">
+        <div class="details">
+          <h2>Starter</h2>
+          <p class="price"><strong>$19</strong>/month</p>
+          <ul><li>All 30 languages</li><li>One-click store translation</li><li>Built for Shopify stores</li></ul>
+        </div>
+        <div id="signup">
+          <form novalidate method="post">
+            <h2>Get started with Versalo</h2>
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required maxlength="120" aria-describedby="name-error" />
+            <span class="error" id="name-error" aria-live="polite"></span>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error" />
+            <span class="error" id="email-error" aria-live="polite"></span>
+            <button type="submit" class="cta">Sign up for Starter <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <p class="note">Demo signup. Your details won’t be saved.</p>
+          </form>
+          <div class="success" hidden tabindex="-1" role="status"><h2>You're signed up!</h2><p>Your demo signup for Starter is complete. No payment was taken.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src={base+"mark.svg"} width="34" height="34" alt=""/>Versalo</a><a href="#top">Back to top ↑</a></footer>
+  <script src="../site.js"></script>
+</body>
+</html>
+
+
