@@ -79,6 +79,7 @@ nav, footer { justify-content: space-between; min-height: 82px }
   padding: 42px 0 clamp(80px,8.5vw,160px);
 }
 .street picture, .street picture img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1 }
+.street picture img { object-fit: cover; object-position: center bottom }
 .intro { width: 100% }
 h1 { font-size: clamp(3rem,6.1vw,6rem); font-weight: 580; line-height: 1.03; letter-spacing: -.04em }
 h1 em { position: relative; display: block; width: fit-content; margin-inline: auto; font-size: 1.08em; line-height: 1.06 }
@@ -169,13 +170,13 @@ footer { border-top: 1px solid var(--line); padding-block: 30px }
 footer .brand { font-size: 1.45rem }
 @media (max-width: 1050px) {
   .wrap { width: 92% }
-  .street { min-height: 540px }
+  .street { min-height: clamp(470px, 52vw, 540px) }
   .actions .cta { padding-inline: 18px; font-size: .9rem; min-height: 50px }
   .intro p { width: 46%; max-width: 400px }
   .bubble.fr { left: 10% }
   .bubble.it { right: 12% }
-  .bubble.es { left: 13%; top: 62% }
-  .bubble.de { right: 13%; top: 61% }
+  .bubble.es { left: 10%; top: 62% }
+  .bubble.de { right: 10%; top: 61% }
   .benefits article { padding-inline: 5% }
   .plan { grid-template-columns: 45% 1fr }
   .benefits p, li { font-size: .94rem }
@@ -192,8 +193,8 @@ footer .brand { font-size: 1.45rem }
   #menu[aria-expanded=true] span:last-child { transform: translateY(-4px) rotate(-45deg) }
   .links { display: none; position: absolute; top: 100%; left: 0; width: 100%; padding: 6px 5% 22px; background: var(--paper); box-shadow: 0 12px 12px #16356814 }
   .links.open { display: grid; gap: 5px }
-  .street { padding: clamp(46px,10vw,76px) 0 clamp(230px,48vw,365px); min-height: 0; background: linear-gradient(#c0e5ff,#d3eeff 62%) }
-  .street picture { top: auto; height: clamp(250px,58vw,430px); mask-image: linear-gradient(transparent,black 28%) }
+  .street { padding: clamp(46px,10vw,76px) 0 clamp(205px,48vw,365px); min-height: 0; background: linear-gradient(#c0e5ff,#d3eeff 62%) }
+  .street picture { top: auto; height: clamp(190px,55vw,418px); mask-image: linear-gradient(transparent,black 28%) }
   h1 { font-size: clamp(2.3rem,11.9vw,4.35rem); max-width: 10em; margin: auto }
   h1 em { font-size: 1.05em }
   .intro p { width: 87%; font-size: 1rem; margin-top: 24px }
@@ -233,4 +234,3 @@ footer .brand { font-size: 1.45rem }
   :root { scroll-behavior: auto }
   * { transition: none !important }
 }
-

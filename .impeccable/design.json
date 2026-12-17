@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T11:43:25.943Z",
+  "title": "Design System: Versalo",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "displayName": "Cobalt",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0504 263.0)",
+          "oklch(26% 0.0954 263.0)",
+          "oklch(38% 0.1440 263.0)",
+          "oklch(49% 0.1800 263.0)",
+          "oklch(61% 0.1710 263.0)",
+          "oklch(72% 0.1368 263.0)",
+          "oklch(84% 0.0810 263.0)",
+          "oklch(95% 0.0288 263.0)"
+        ]
+      },
+      "deep": {
+        "displayName": "Deep cobalt",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0504 263.4)",
+          "oklch(26% 0.0954 263.4)",
+          "oklch(38% 0.1440 263.4)",
+          "oklch(49% 0.1800 263.4)",
+          "oklch(61% 0.1710 263.4)",
+          "oklch(72% 0.1368 263.4)",
+          "oklch(84% 0.0810 263.4)",
+          "oklch(95% 0.0288 263.4)"
+        ]
+      },
+      "ink": {
+        "displayName": "Navy ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0176 256.8)",
+          "oklch(26% 0.0333 256.8)",
+          "oklch(38% 0.0503 256.8)",
+          "oklch(49% 0.0628 256.8)",
+          "oklch(61% 0.0597 256.8)",
+          "oklch(72% 0.0477 256.8)",
+          "oklch(84% 0.0283 256.8)",
+          "oklch(95% 0.0101 256.8)"
+        ]
+      },
+      "paper": {
+        "displayName": "Ivory paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0027 87.5)",
+          "oklch(26% 0.0052 87.5)",
+          "oklch(38% 0.0078 87.5)",
+          "oklch(49% 0.0098 87.5)",
+          "oklch(61% 0.0093 87.5)",
+          "oklch(72% 0.0074 87.5)",
+          "oklch(84% 0.0044 87.5)",
+          "oklch(95% 0.0016 87.5)"
+        ]
+      },
+      "sky": {
+        "displayName": "Pale sky",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0056 238.7)",
+          "oklch(26% 0.0106 238.7)",
+          "oklch(38% 0.0160 238.7)",
+          "oklch(49% 0.0200 238.7)",
+          "oklch(61% 0.0190 238.7)",
+          "oklch(72% 0.0152 238.7)",
+          "oklch(84% 0.0090 238.7)",
+          "oklch(95% 0.0032 238.7)"
+        ]
+      },
+      "secondary": {
+        "displayName": "Slate",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0125 258.3)",
+          "oklch(26% 0.0237 258.3)",
+          "oklch(38% 0.0358 258.3)",
+          "oklch(49% 0.0447 258.3)",
+          "oklch(61% 0.0425 258.3)",
+          "oklch(72% 0.0340 258.3)",
+          "oklch(84% 0.0201 258.3)",
+          "oklch(95% 0.0072 258.3)"
+        ]
+      },
+      "line": {
+        "displayName": "Pale stone",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0023 114.2)",
+          "oklch(26% 0.0043 114.2)",
+          "oklch(38% 0.0065 114.2)",
+          "oklch(49% 0.0081 114.2)",
+          "oklch(61% 0.0077 114.2)",
+          "oklch(72% 0.0062 114.2)",
+          "oklch(84% 0.0037 114.2)",
+          "oklch(95% 0.0013 114.2)"
+        ]
+      },
+      "white": {
+        "displayName": "White",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "error": {
+        "displayName": "Brick red",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0499 26.6)",
+          "oklch(26% 0.0944 26.6)",
+          "oklch(38% 0.1425 26.6)",
+          "oklch(49% 0.1781 26.6)",
+          "oklch(61% 0.1692 26.6)",
+          "oklch(72% 0.1353 26.6)",
+          "oklch(84% 0.0801 26.6)",
+          "oklch(95% 0.0285 26.6)"
+        ]
+      },
+      "added": {
+        "displayName": "Bottle green",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0253 160.8)",
+          "oklch(26% 0.0478 160.8)",
+          "oklch(38% 0.0722 160.8)",
+          "oklch(49% 0.0903 160.8)",
+          "oklch(61% 0.0858 160.8)",
+          "oklch(72% 0.0686 160.8)",
+          "oklch(84% 0.0406 160.8)",
+          "oklch(95% 0.0144 160.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Main heading"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Benefit titles"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Body copy and field entries"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels"
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "Section links"
+      }
+    },
+    "shadows": [
+      {
+        "name": "opening-actions",
+        "value": "0 4px 10px #123e6b14",
+        "purpose": "Separate actions from the painted background."
+      },
+      {
+        "name": "greeting",
+        "value": "0 5px 8px #17315129",
+        "purpose": "Drop shadow follows the speech tail."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 12px 12px #16356814",
+        "purpose": "Separate the open menu from the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "action",
+        "value": "background .2s, transform .2s",
+        "purpose": "Action hover response."
+      },
+      {
+        "name": "greeting",
+        "value": "transform .28s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Straighten a greeting on hover or focus."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1050px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "narrow",
+        "value": "365px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Signup action.",
+      "html": "<button class=\"ds-action\">Get started <svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\"><path d=\"M3 12h17m-7-7 7 7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 27px;background:var(--blue,#1855df);color:white;border:0;border-radius:100px;font:700 1rem/1.6 Jakarta,sans-serif;cursor:pointer;transition:background .2s,transform .2s}.ds-action:hover{background:var(--deep,#103fb1);transform:translateY(-2px)}.ds-action:active{transform:none}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Compact action",
+      "kind": "button",
+      "refersTo": "button-compact",
+      "description": "Navigation signup action.",
+      "html": "<button class=\"ds-action\">Get started <svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\"><path d=\"M3 12h17m-7-7 7 7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 27px;background:var(--blue,#1855df);color:white;border:0;border-radius:100px;font:700 1rem/1.6 Jakarta,sans-serif;cursor:pointer;transition:background .2s,transform .2s}.ds-action:hover{background:var(--deep,#103fb1);transform:translateY(-2px)}.ds-action:active{transform:none}.ds-action{min-height:44px;padding-inline:21px;gap:9px;font-size:.92rem}.ds-action svg{width:18px}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Link to the example.",
+      "html": "<button class=\"ds-action\"><svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"currentColor\" stroke-width=\"1.8\" fill=\"none\"/><path fill=\"currentColor\" d=\"M10 7.5v9l7-4.5Z\"/></svg>See how it works</button>",
+      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 27px;background:var(--blue,#1855df);color:white;border:0;border-radius:100px;font:700 1rem/1.6 Jakarta,sans-serif;cursor:pointer;transition:background .2s,transform .2s}.ds-action:hover{background:var(--deep,#103fb1);transform:translateY(-2px)}.ds-action:active{transform:none}.ds-action{background:white;color:var(--ink,#102644);gap:9px;padding-inline:23px;box-shadow:0 4px 10px #123e6b14}.ds-action:hover{background:#f0f8ff}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Product action",
+      "kind": "button",
+      "refersTo": "button-cart",
+      "description": "Sample cart control.",
+      "html": "<button class=\"ds-cart\" aria-pressed=\"false\">Add to cart</button>",
+      "css": ".ds-cart{border:0;cursor:pointer;font:700 1rem/1.6 Jakarta,sans-serif;background:var(--ink,#102644);color:white;padding:13px 24px;border-radius:8px}.ds-cart:hover{background:var(--deep,#103fb1)}.ds-cart[aria-pressed=true]{background:#176444}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Signup email with a visible label.",
+      "html": "<label class=\"ds-field\">Email<input type=\"email\" autocomplete=\"email\" aria-invalid=\"false\"></label>",
+      "css": ".ds-field{font:700 .94rem/1.6 Jakarta,sans-serif;color:var(--ink,#102644)}.ds-field input{display:block;width:100%;margin-top:6px;border:1px solid #98a4b1;border-radius:8px;padding:11px 14px;caret-color:var(--blue,#1855df);font:500 1rem/1.6 Jakarta,sans-serif;color:inherit}.ds-field input[aria-invalid=true]{border-color:var(--error,#b22424)}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Section links",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Links between the logo and signup action.",
+      "html": "<nav class=\"ds-links\"><a href=\"#benefits\">Benefits</a><a href=\"#demo\">Live demo</a><a href=\"#pricing\">Pricing</a></nav>",
+      "css": ".ds-links{background:var(--paper,#fffcf5);display:flex;gap:clamp(28px,3vw,54px);align-items:center}.ds-links a{font:600 .95rem/1.6 Jakarta,sans-serif;color:var(--ink,#102644);text-decoration:none;padding-block:10px}.ds-links a:hover{color:var(--blue,#1855df)}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Languages",
+      "kind": "chip",
+      "refersTo": "choice",
+      "description": "Current language beside an alternative.",
+      "html": "<div class=\"ds-options\"><button aria-pressed=\"true\">English</button><button lang=\"fr\" aria-pressed=\"false\">Français</button></div>",
+      "css": ".ds-options{display:flex;gap:6px;background:var(--sky,#e7f5ff)}.ds-options button{cursor:pointer;border:none;background:transparent;color:var(--ink,#102644);font:700 1rem/1.6 Jakarta,sans-serif;border-radius:26px;padding:10px 18px;min-height:44px}.ds-options button:hover{background:white}.ds-options button[aria-pressed=true]{background:var(--blue,#1855df);color:white}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Greeting",
+      "kind": "custom",
+      "refersTo": "greeting",
+      "description": "Language shortcut over an illustration.",
+      "html": "<a class=\"ds-greeting\" href=\"#demo\" lang=\"fr\">Bonjour !</a>",
+      "css": ".ds-greeting{position:relative;display:inline-flex;align-items:center;gap:.55em;background:white;color:var(--ink,#102644);padding:.68em 1em;text-decoration:none;font:700 clamp(.95rem,1.3vw,1.4rem)/1.3 Jakarta,sans-serif;border-radius:2em;transform:rotate(-7deg);filter:drop-shadow(0 5px 8px #17315129);transition:transform .28s cubic-bezier(.16,1,.3,1)}.ds-greeting:before{content:\"\";width:1.38em;height:1.38em;border-radius:50%;background:linear-gradient(90deg,#153f9a 33%,white 33% 67%,#ee3440 67%)}.ds-greeting:after{content:\"\";position:absolute;width:1.16em;height:1.14em;top:calc(100% - .62em);left:18%;background:white;border-bottom-right-radius:100%;transform:skewX(-15deg)}.ds-greeting:hover,.ds-greeting:focus-visible{transform:translateY(-5px) rotate(0) scale(1.07)}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    },
+    {
+      "name": "Plan panel",
+      "kind": "card",
+      "refersTo": "plan",
+      "description": "Price and signup in adjacent sections.",
+      "html": "<section class=\"ds-plan\"><div><h2>Starter</h2><strong>$19</strong>/month</div><div><h2>Get started with Versalo</h2><button class=\"ds-action\">Sign up for Starter <svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\"><path d=\"M3 12h17m-7-7 7 7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button></div></section>",
+      "css": ".ds-action{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 27px;background:var(--blue,#1855df);color:white;border:0;border-radius:100px;font:700 1rem/1.6 Jakarta,sans-serif;cursor:pointer;transition:background .2s,transform .2s}.ds-action:hover{background:var(--deep,#103fb1);transform:translateY(-2px)}.ds-action:active{transform:none}.ds-plan{display:grid;grid-template-columns:44% 1fr;border:1px solid var(--line,#dedfd9);border-radius:16px;background:white;color:var(--ink,#102644);font:500 1.15rem/1.6 Jakarta,sans-serif;overflow:hidden;container-type:inline-size}.ds-plan div{padding:clamp(32px,4vw,64px)}.ds-plan div:first-child{background:var(--ink,#102644);color:white}.ds-plan h2{font:600 2.04rem/1.07 var(--display,Georgia,serif);margin:0 0 24px;letter-spacing:-.035em}.ds-plan strong{font:550 4.5rem/1 var(--display,Georgia,serif);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.04em;margin-right:7px}@container(max-width:680px){.ds-plan div{grid-column:1/-1;padding:30px 7%}.ds-plan strong{font-size:3.6rem}}:focus-visible{outline:3px solid var(--blue,#1855df);outline-offset:4px}@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Mediterranean shopping street",
+    "overview": "Painted storefronts and small shop objects give Versalo a sunny, familiar setting. The cobalt lettering picks up the color of the awnings. Open sky leaves enough space to read the words.\n\nThe same palette carries through quieter tasks. Warm paper separates short passages, pale sky groups the interactive example and dark ink draws attention to pricing.",
+    "keyCharacteristics": [
+      "Painterly scenes with room for live text",
+      "Cobalt italics within navy serif headings",
+      "White speech bubbles paired with real language controls"
+    ],
+    "rules": [
+      {
+        "name": "The Selection Rule",
+        "body": "Use a solid cobalt fill and white text for the selected language. Keep the other choices transparent at rest.",
+        "section": "colors"
+      },
+      {
+        "name": "The Emphasis Rule",
+        "body": "Set a short phrase in cobalt italic within a serif heading. Keep supporting text upright.",
+        "section": "typography"
+      },
+      {
+        "name": "The Shadow Rule",
+        "body": "Use soft shadows where controls overlap illustrations or an open menu covers content. Separate panels with color and fine borders.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do place type over the quiet part of a painting.",
+      "Do pair each language marker with readable text.",
+      "Do keep keyboard focus visible on every control."
+    ],
+    "donts": [
+      "Don't rely on a flag alone to identify a language.",
+      "Don't communicate a field error by color alone.",
+      "Don't constrain translated product text to a fixed height."
+    ]
+  }
+}
